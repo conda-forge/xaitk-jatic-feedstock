@@ -1,13 +1,13 @@
 {% set name = "xaitk-jatic" %}
-{% set version = "0.8.1" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/xaitk_jatic-{{ version }}.tar.gz
-  sha256: 3bfe5408383331cf84f52df23f50849db42e8aaeaaf73f18fe8506d406119056
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/xaitk_jatic-{{ version }}.tar.gz
+  sha256: d6464bd7f1d079deee0c7c9deb7bef5d4598ae1b348cdc061abfbe291c03a08f
 
 build:
   entry_points:
